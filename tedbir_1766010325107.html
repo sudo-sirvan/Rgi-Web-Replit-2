@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="az"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>İdman Tədbirləri - İdman Azərbaycan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#46ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131811",
+                        "surface-dark": "#1e271c",
+                        "border-dark": "#2c3928",
+                        "text-dim": "#a3b99d",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Space Grotesk", sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-10 py-3 bg-surface-dark/50 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-primary">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z" fill="currentColor"></path>
+<path clip-rule="evenodd" d="M39.998 12.236C39.9944 12.2537 39.9875 12.2845 39.9748 12.3294C39.9436 12.4399 39.8949 12.5741 39.8346 12.7175C39.8168 12.7597 39.7989 12.8007 39.7813 12.8398C38.5103 13.7113 35.9788 14.9393 33.7095 15.4811C30.9875 16.131 27.6413 16.5217 24 16.5217C20.3587 16.5217 17.0125 16.131 14.2905 15.4811C12.0012 14.9346 9.44505 13.6897 8.18538 12.8168C8.17384 12.7925 8.16216 12.767 8.15052 12.7408C8.09919 12.6249 8.05721 12.5114 8.02977 12.411C8.00356 12.3152 8.00039 12.2667 8.00004 12.2612C8.00004 12.261 8 12.2607 8.00004 12.2612C8.00004 12.2359 8.0104 11.9233 8.68485 11.3686C9.34546 10.8254 10.4222 10.2469 11.9291 9.72276C14.9242 8.68098 19.1919 8 24 8C28.8081 8 33.0758 8.68098 36.0709 9.72276C37.5778 10.2469 38.6545 10.8254 39.3151 11.3686C39.9006 11.8501 39.9857 12.1489 39.998 12.236ZM4.95178 15.2312L21.4543 41.6973C22.6288 43.5809 25.3712 43.5809 26.5457 41.6973L43.0534 15.223C43.0709 15.1948 43.0878 15.1662 43.104 15.1371L41.3563 14.1648C43.104 15.1371 43.1038 15.1374 43.104 15.1371L43.1051 15.135L43.1065 15.1325L43.1101 15.1261L43.1199 15.1082C43.1276 15.094 43.1377 15.0754 43.1497 15.0527C43.1738 15.0075 43.2062 14.9455 43.244 14.8701C43.319 14.7208 43.4196 14.511 43.5217 14.2683C43.6901 13.8679 44 13.0689 44 12.2609C44 10.5573 43.003 9.22254 41.8558 8.2791C40.6947 7.32427 39.1354 6.55361 37.385 5.94477C33.8654 4.72057 29.133 4 24 4C18.867 4 14.1346 4.72057 10.615 5.94478C8.86463 6.55361 7.30529 7.32428 6.14419 8.27911C4.99695 9.22255 3.99999 10.5573 3.99999 12.2609C3.99999 13.1275 4.29264 13.9078 4.49321 14.3607C4.60375 14.6102 4.71348 14.8196 4.79687 14.9689C4.83898 15.0444 4.87547 15.1065 4.9035 15.1529C4.91754 15.1762 4.92954 15.1957 4.93916 15.2111L4.94662 15.223L4.95178 15.2312ZM35.9868 18.996L24 38.22L12.0131 18.996C12.4661 19.1391 12.9179 19.2658 13.3617 19.3718C16.4281 20.1039 20.0901 20.5217 24 20.5217C27.9099 20.5217 31.5719 20.1039 34.6383 19.3718C35.082 19.2658 35.5339 19.1391 35.9868 18.996Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">İDMAN AZƏRBAYCAN</h2>
+</div>
+<div class="hidden lg:flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Əsas</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Haqqımızda</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">Tədbirlər</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Xəbərlər</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Əlaqə</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-dim flex border-none bg-surface-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-surface-dark focus:border-none h-full placeholder:text-text-dim px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Axtarış..." value=""/>
+</div>
+</label>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark hover:bg-white transition-colors text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Giriş</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center w-full">
+<!-- Hero Section -->
+<div class="w-full relative">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Athletes running on a track field with stadium lights in background" style='background-image: linear-gradient(to bottom, rgba(19, 24, 17, 0.4) 0%, rgba(19, 24, 17, 1) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCvAqAg5hPAzvysrLnRq88jko2Hh4YQ7HLhH0ipzMJEaLJWjYSAPnf_DF1uH7Xh3_osdEbBgI0A_MaQaX-zCFtFfT8fwTMnUqFMiKxmJ1P-JhMd_mQhYg75rFSaZtNWnO4paC_2_Mz3ZI0eDD2q_OmoeVMeqWWTM8UrH-pMOufo4LTY-EZPi1WA0wJ0fRNKICUkR6EC4j36JZSrijQle2mYIdLUnMsyeSs7ZO0Chyczdg9H5GgQj92Rx4iNQDMb0RUneD3fEgoAak");'></div>
+</div>
+<div class="relative z-10 w-full max-w-[1200px] mx-auto px-4 md:px-10 py-16 md:py-24 flex flex-col items-center justify-center text-center">
+<h1 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em] uppercase mb-4 drop-shadow-xl">
+                        İdman Tədbirləri
+                    </h1>
+<h2 class="text-gray-200 text-base md:text-lg font-normal leading-normal max-w-2xl mb-8">
+                        Azərbaycanın ən böyük idman yarışlarını və tədbirlərini kəşf edin. Gələcək çempionatlar, yerli turnirlər və daha çoxu.
+                    </h2>
+<!-- Search Bar in Hero -->
+<label class="flex flex-col w-full max-w-[600px] h-14 md:h-16 shadow-2xl">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full overflow-hidden border border-border-dark">
+<div class="text-text-dim flex bg-surface-dark items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="flex w-full min-w-0 flex-1 bg-surface-dark text-white placeholder:text-text-dim px-2 text-sm md:text-base focus:outline-none" placeholder="Tədbir, komanda və ya stadion axtar..." value=""/>
+<button class="flex items-center justify-center h-full px-6 bg-primary text-background-dark text-sm md:text-base font-bold hover:bg-white transition-colors">
+<span>Axtar</span>
+</button>
+</div>
+</label>
+</div>
+</div>
+<!-- Main Content Container -->
+<div class="w-full max-w-[1200px] px-4 md:px-10 py-8 flex flex-col gap-8">
+<!-- Filters & View Toggle Row -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-border-dark pb-6">
+<!-- Chips Filter -->
+<div class="flex gap-3 overflow-x-auto pb-2 md:pb-0 scrollbar-hide w-full md:w-auto">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary text-background-dark pl-4 pr-3 font-bold transition-all hover:opacity-90">
+<p class="text-sm leading-normal">Bütün Tədbirlər</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark hover:bg-border-dark pl-4 pr-3 border border-transparent hover:border-text-dim transition-all group">
+<p class="text-white text-sm font-medium leading-normal">Futbol</p>
+<span class="material-symbols-outlined text-white text-[18px]">sports_soccer</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark hover:bg-border-dark pl-4 pr-3 border border-transparent hover:border-text-dim transition-all group">
+<p class="text-white text-sm font-medium leading-normal">Gimnastika</p>
+<span class="material-symbols-outlined text-white text-[18px]">sports_gymnastics</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark hover:bg-border-dark pl-4 pr-3 border border-transparent hover:border-text-dim transition-all group">
+<p class="text-white text-sm font-medium leading-normal">Güləş</p>
+<span class="material-symbols-outlined text-white text-[18px]">sports_martial_arts</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark hover:bg-border-dark pl-4 pr-3 border border-transparent hover:border-text-dim transition-all group">
+<p class="text-white text-sm font-medium leading-normal">Cüdo</p>
+<span class="material-symbols-outlined text-white text-[18px]">sports_kabaddi</span>
+</button>
+</div>
+<!-- View Toggle -->
+<div class="flex h-10 shrink-0 items-center bg-surface-dark rounded-lg p-1 border border-border-dark">
+<label class="flex cursor-pointer h-full px-4 items-center justify-center rounded bg-background-dark text-white shadow-sm transition-all">
+<span class="material-symbols-outlined text-[18px] mr-2">grid_view</span>
+<span class="text-sm font-medium">Kartlar</span>
+<input checked="" class="hidden" name="view-toggle" type="radio" value="Kartlar"/>
+</label>
+<label class="flex cursor-pointer h-full px-4 items-center justify-center rounded text-text-dim hover:text-white transition-all">
+<span class="material-symbols-outlined text-[18px] mr-2">calendar_month</span>
+<span class="text-sm font-medium">Təqvim</span>
+<input class="hidden" name="view-toggle" type="radio" value="Təqvim"/>
+</label>
+</div>
+</div>
+<!-- Featured Event Banner -->
+<div class="w-full relative rounded-xl overflow-hidden group cursor-pointer border border-border-dark hover:border-primary/50 transition-colors">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Dark dramatic stadium soccer field" style='background-image: linear-gradient(to right, rgba(19, 24, 17, 0.95) 0%, rgba(19, 24, 17, 0.4) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAlc1PzJdLoHuk7bwP11NHhtEeUqwaj-Zbqfaffl0gYE54vRu1ZP9KGcwZ4EGTwA3s_W6Cbzag_LOUWyYMUiCgALowozO1DqnGF6hHePSxiTVxj_YPebIK7pFzgD5Nqr0iWhAW58QF6J1AAzh9B0YWFq9GAYVvQtomBjbYQigStLOJV2eMwYA5qLR1_yH0no8ZN4FzEdy-cmBKvQeGjD2dHyhE_EUOrRfa3kbyt5cV6dbBbTFEQMD3a09H7PBzZl88ezVpiGH5xldw");'></div>
+<div class="relative z-10 p-6 md:p-10 flex flex-col justify-center h-full min-h-[280px]">
+<div class="inline-flex items-center gap-2 mb-3">
+<span class="bg-primary text-background-dark text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Tədbir Vurğusu</span>
+<span class="text-white text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">calendar_today</span> 15 Noyabr, 20:00</span>
+</div>
+<h3 class="text-white text-3xl md:text-5xl font-bold uppercase leading-tight mb-2">Azərbaycan Kuboku Finalı</h3>
+<p class="text-gray-300 text-lg mb-6 max-w-xl">İlin ən böyük futbol hadisəsi. Qələbə uğrunda mübarizəyə şahid olun.</p>
+<div class="flex gap-4">
+<button class="bg-primary hover:bg-white text-background-dark font-bold py-3 px-6 rounded-lg transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined">confirmation_number</span>
+                                Bilet Al
+                            </button>
+<button class="bg-surface-dark/80 hover:bg-surface-dark text-white border border-border-dark hover:border-primary/50 font-medium py-3 px-6 rounded-lg transition-all backdrop-blur-sm">
+                                Ətraflı
+                            </button>
+</div>
+</div>
+</div>
+<!-- Upcoming Events Grid -->
+<div class="flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<h2 class="text-white text-2xl font-bold uppercase tracking-tight">Gələcək Tədbirlər</h2>
+<a class="text-primary text-sm font-bold hover:underline flex items-center gap-1" href="#">
+                            Hamısına bax <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="group relative flex flex-col bg-surface-dark border border-border-dark rounded-xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/5">
+<div class="h-48 overflow-hidden relative">
+<div class="absolute top-3 left-3 bg-background-dark/90 text-primary px-3 py-1 rounded text-xs font-bold border border-primary/20 z-10 backdrop-blur-sm">
+                                    Gimnastika
+                                </div>
+<img alt="Rhythmic gymnast with ribbon" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100" data-alt="Gymnast performing with ribbon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA53HgoKUHXy6axeZg9KRwg-dwKJrVl5Mv8gFUF3wxzJdoDKiuZF_KuItdV47gpkzxREduHHQB6ONr3iY6daVk8fIpPBxwHyw-gJE8roUWFIVZ1Sm8IYmL62xP0UeZ7p5WSoZSbOkM0AN7wvXmWy-LIDQKMzuxdgZ5tkaAhYAICTLGqydpOb8a5wjYrpLeDUexI4BoaqD6uqhY9eFvA6eoiC8cpR9q32zA86jH4nHNEn0SfuBsc2SysV6BWWUCChGd5qxf6dIXJDzg"/>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg">24 Okt</span>
+<span class="text-text-dim text-xs uppercase tracking-wide">Cümə axşamı, 19:00</span>
+</div>
+</div>
+<h3 class="text-white text-xl font-bold leading-tight mb-2 group-hover:text-primary transition-colors">Bədii Gimnastika üzrə Bakı Çempionatı</h3>
+<div class="flex items-center gap-2 text-gray-400 text-sm mb-4 mt-auto pt-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Milli Gimnastika Arenası</span>
+</div>
+<button class="w-full mt-2 py-2.5 rounded-lg border border-border-dark bg-transparent text-white font-medium hover:bg-primary hover:text-background-dark hover:border-primary transition-all duration-200">
+                                    Ətraflı
+                                </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative flex flex-col bg-surface-dark border border-border-dark rounded-xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/5">
+<div class="h-48 overflow-hidden relative">
+<div class="absolute top-3 left-3 bg-background-dark/90 text-primary px-3 py-1 rounded text-xs font-bold border border-primary/20 z-10 backdrop-blur-sm">
+                                    Cüdo
+                                </div>
+<img alt="Judo athletes competing" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100" data-alt="Two judo fighters in white gi grappling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8Ou_yGxmG8wYPOc7yRZVGzf7f3T48sbJ368ucdDd6R0GyTgH2sJqwDJijanTs-op96fK_fzYrcBXb-n3VXjwINgFGjkTJxNggspS6kjOrZb01HphNok0XEuuf_FDwiQaoOAJEJsK4ScrCcixxwVM9MgAlXQl9xc0CrSCyvL2domZe-QK8-E0DveV_OkNdCmhW5trC2fLKTke27o_mhUKYMkXeaOUKxK7PN3Yom4or88HNXYErc7Etn4DtUYKFARypBjQ3xFJtR-E"/>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg">02 Noy</span>
+<span class="text-text-dim text-xs uppercase tracking-wide">Şənbə, 10:00</span>
+</div>
+</div>
+<h3 class="text-white text-xl font-bold leading-tight mb-2 group-hover:text-primary transition-colors">Böyüklər arasında Cüdo üzrə Qran-Pri</h3>
+<div class="flex items-center gap-2 text-gray-400 text-sm mb-4 mt-auto pt-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Heydər Əliyev adına İdman Sarayı</span>
+</div>
+<button class="w-full mt-2 py-2.5 rounded-lg border border-border-dark bg-transparent text-white font-medium hover:bg-primary hover:text-background-dark hover:border-primary transition-all duration-200">
+                                    Ətraflı
+                                </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative flex flex-col bg-surface-dark border border-border-dark rounded-xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/5">
+<div class="h-48 overflow-hidden relative">
+<div class="absolute top-3 left-3 bg-background-dark/90 text-primary px-3 py-1 rounded text-xs font-bold border border-primary/20 z-10 backdrop-blur-sm">
+                                    Basketbol
+                                </div>
+<img alt="Basketball player dribbling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100" data-alt="Basketball player dribbling ball on court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcUqIDJCBEfaVFLIgt8h5vxhmWheydGIxYu16G1nmVGCjc_JoeLe7-En_hi18k0W3WMs_0aycX10NKxex1SH5nvC5gGBl9I8jZTow8nFSSLPqLrTH29FAOjz7azIid7McBYADE-R6yWs0IY5eRFiOkwu6-Y-SeUc1zWCmxu37MCZyCCsXMgSTTIzWTNwDrRkaf4e_xIyWO6VFjTRDU2JcoXDEtzrkfcTwjHllqBWyegj-avO--QYl7Moic7H1oPfJaYhwzabP4V40"/>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg">10 Noy</span>
+<span class="text-text-dim text-xs uppercase tracking-wide">Bazar, 16:30</span>
+</div>
+</div>
+<h3 class="text-white text-xl font-bold leading-tight mb-2 group-hover:text-primary transition-colors">Azərbaycan Basketbol Liqası: Sabah vs NTD</h3>
+<div class="flex items-center gap-2 text-gray-400 text-sm mb-4 mt-auto pt-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Sərhədçi İdman Mərkəzi</span>
+</div>
+<button class="w-full mt-2 py-2.5 rounded-lg border border-border-dark bg-transparent text-white font-medium hover:bg-primary hover:text-background-dark hover:border-primary transition-all duration-200">
+                                    Ətraflı
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Past Events / Archive Section -->
+<div class="mt-8">
+<div class="flex items-center gap-4 mb-6 cursor-pointer group w-fit">
+<div class="h-[1px] w-8 bg-text-dim group-hover:bg-primary transition-colors"></div>
+<h2 class="text-text-dim group-hover:text-white text-lg font-bold uppercase tracking-tight transition-colors">Keçmiş Tədbirlər Arxivi</h2>
+<span class="material-symbols-outlined text-text-dim group-hover:text-primary transition-colors">expand_more</span>
+</div>
+<div class="bg-surface-dark border border-border-dark rounded-xl p-6">
+<div class="flex flex-col gap-4">
+<!-- Archive Item 1 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-border-dark/50 last:border-0 last:pb-0 hover:bg-white/5 p-3 rounded-lg transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-background-dark p-3 rounded-lg border border-border-dark text-center min-w-[70px]">
+<span class="block text-text-dim text-xs uppercase">Sent</span>
+<span class="block text-white font-bold text-xl">28</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg">Formula 1 Azərbaycan Qran Prisi 2024</h4>
+<p class="text-text-dim text-sm">Bakı Şəhər Halqası • Avtoidman</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-3 py-1 rounded-full bg-border-dark/50 text-text-dim text-xs font-medium">Bitmişdir</span>
+<button class="text-primary hover:text-white text-sm font-bold">Nəticələr</button>
+</div>
+</div>
+<!-- Archive Item 2 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-border-dark/50 last:border-0 last:pb-0 hover:bg-white/5 p-3 rounded-lg transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-background-dark p-3 rounded-lg border border-border-dark text-center min-w-[70px]">
+<span class="block text-text-dim text-xs uppercase">Avq</span>
+<span class="block text-white font-bold text-xl">14</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg">Gənclər arası Avropa Kuboku</h4>
+<p class="text-text-dim text-sm">Şağan Olimpiya İdman Kompleksi • Həndbol</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-3 py-1 rounded-full bg-border-dark/50 text-text-dim text-xs font-medium">Bitmişdir</span>
+<button class="text-primary hover:text-white text-sm font-bold">Nəticələr</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-border-dark bg-background-dark text-white py-12 px-10 mt-10">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-white">
+<div class="size-6 text-primary">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold">İDMAN AZƏRBAYCAN</h2>
+</div>
+<p class="text-text-dim text-sm">Azərbaycan idmanının inkişafı və təbliği naminə çalışan rəsmi platforma.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-bold mb-2">Naviqasiya</h4>
+<a class="text-text-dim hover:text-primary text-sm transition-colors" href="#">Ana Səhifə</a>
+<a class="text-text-dim hover:text-primary text-sm transition-colors" href="#">Tədbirlər</a>
+<a class="text-text-dim hover:text-primary text-sm transition-colors" href="#">Federasiyalar</a>
+<a class="text-text-dim hover:text-primary text-sm transition-colors" href="#">Xəbərlər</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-bold mb-2">Dəstək</h4>
+<a class="text-text-dim hover:text-primary text-sm transition-colors" href="#">Əlaqə</a>
+<a class="text-text-dim hover:text-primary text-sm transition-colors" href="#">FAQ</a>
+<a class="text-text-dim hover:text-primary text-sm transition-colors" href="#">Gizlilik Siyasəti</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold">Abunə Ol</h4>
+<div class="flex">
+<input class="bg-surface-dark border border-border-dark text-white text-sm rounded-l px-4 py-2 focus:outline-none w-full" placeholder="Email ünvanınız" type="email"/>
+<button class="bg-primary hover:bg-white text-background-dark font-bold px-4 rounded-r transition-colors">
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</div>
+<div class="flex gap-4 mt-2">
+<a class="text-text-dim hover:text-white transition-colors" href="#"><i class="fa-brands fa-facebook"></i>FB</a>
+<a class="text-text-dim hover:text-white transition-colors" href="#">IG</a>
+<a class="text-text-dim hover:text-white transition-colors" href="#">TW</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-10 pt-6 border-t border-border-dark flex justify-between items-center">
+<p class="text-text-dim text-xs">© 2024 İdman Azərbaycan. Bütün hüquqlar qorunur.</p>
+</div>
+</footer>
+</div>
+</body></html>
